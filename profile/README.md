@@ -5,14 +5,8 @@ Automatiza a comunicação entre a escola e os responsáveis pelos alunos faltan
 
 ## Repositórios
 
-<div align="center">
-  <a href="https://github.com/JAnotificacoes/JANotificacoes-backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JAnotificacoes&repo=JANotificacoes-backend&theme=holi" />
-  </a>
-  <a href="https://github.com/JAnotificacoes/JANotificacoes-frontend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JAnotificacoes&repo=JANotificacoes-frontend&theme=holi" />
-  </a>
-</div>
+- [**JANotificacoes-backend**](https://github.com/JAnotificacoes/JANotificacoes-backend) — API REST (FastAPI + Supabase)
+- [**JANotificacoes-frontend**](https://github.com/JAnotificacoes/JANotificacoes-frontend) — Painel da coordenação (Next.js)
 
 ## Stack
 
